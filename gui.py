@@ -46,10 +46,11 @@ class StoryboardApp(tk.Tk):
         title = ttk.Label(frm, text="Generate a Word Storyboard from an Adapt-authored SCORM ZIP", font=("Arial", 14, "bold"))
         title.grid(row=0, column=0, columnspan=3, sticky="w", pady=(0, 1))
         disclaimer_text = (
-            "This Application was created using Visual Studio Code as the platform and python provided by ESDC.\n"
-            "It creates a Word Docx file storyboard in the language of the course you are using. \n"
+            "This Application creates a Word Docx file storyboard in the language of the course you are using. \n"
             "Although every attempt was made to ensure all of the courses are captured and displayed the output should be checked against the course for accuracy. "
-            "If a new feature is being used, is not shown in your output, please add the optional \"Adapt Properties Schema\" file. You will need to download it from SharePoint.\n"
+            "If a new feature is being used, if this is not working for a cpomponent you are using it is because a handler was not created.\n"
+            "A tool was created that uses the informatoin from a properties.schema file that is part of the component.\n"
+            "Put the components properties.schema file in the space provided. Note: that part of the code is still a work in progress."
             "Good luck and I hope this is a useful tool for you."
         )
         disclaimer = ttk.Label(frm, text=disclaimer_text, wraplength=780, justify="left")
